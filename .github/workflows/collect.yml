@@ -1,0 +1,51 @@
+name: Daily Steam collection
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 매일 한국 시간 09:17 (UTC 00:17). Actions 특성상 몇 분 늦을 수 있음
+  workflow_dispatch:        # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: steam-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect achievements
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: python collect.py
+
+      - name: Collect store, reviews, news, charts
+        if: always()
+        run: python collect_store.py
+
+      - name: Summarize concurrent players
+        if: always()
+        run: python ccu_summary.py
+
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "data: $(TZ=Asia/Seoul date +%F)"
+            git pull --rebase
+            git push
+          fi

@@ -1,0 +1,37 @@
+name: Hourly concurrent players
+
+on:
+  schedule:
+    - cron: "7 * * * *"    # 매시 7분. Actions 특성상 몇 분 늦거나 드물게 건너뛸 수 있음
+  workflow_dispatch:        # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: steam-data
+  cancel-in-progress: false
+
+jobs:
+  ccu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect concurrent players
+        run: python3 collect_ccu.py
+
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "ccu: $(TZ=Asia/Seoul date '+%F %H:%M')"
+            git pull --rebase
+            git push
+          fi
