@@ -23,7 +23,8 @@ def read_csv(path):
 
 
 def main():
-    names = {r["app_id"]: r["name"] for r in read_csv(os.path.join(ROOT, "games.csv"))}
+    names = {r["app_id"]: r["name"] for f in ("games_auto.csv", "games.csv")
+             for r in read_csv(os.path.join(ROOT, f))}
     ach = {
         (r["app_id"], r["achievement_id"]): r
         for r in read_csv(os.path.join(ROOT, "data", "achievements.csv"))

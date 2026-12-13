@@ -32,12 +32,14 @@ def main():
             except (TypeError, ValueError):
                 continue
             key = (r["collected_at"][:10], r["app_id"])
-            groups.setdefault(key, []).append((count, r["collected_at"][11:16]))
+            # 같은 시간대에 여러 번 수집했으면(수동 재실행 등) 그 시간의 첫 측정만 쓴다
+            groups.setdefault(key, {}).setdefault(r["collected_at"][11:13], (count, r["collected_at"][11:16]))
             names[r["app_id"]] = r.get("game_name", "")
 
     order = {g["app_id"]: n for n, g in enumerate(read_games())}
     rows = []
-    for (date, app_id), samples in groups.items():
+    for (date, app_id), by_hour in groups.items():
+        samples = list(by_hour.values())
         counts = [c for c, _ in samples]
         peak, peak_time = max(samples, key=lambda s: s[0])
         rows.append({
