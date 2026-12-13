@@ -32,6 +32,10 @@ jobs:
         if: always()
         run: python collect_store.py
 
+      - name: Update auto list from top 100 chart
+        if: always()
+        run: python update_auto.py
+
       - name: Summarize concurrent players
         if: always()
         run: python ccu_summary.py
@@ -41,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data games_auto.csv
           if git diff --staged --quiet; then
             echo "변경 없음"
           else

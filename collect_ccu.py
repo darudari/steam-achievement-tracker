@@ -25,6 +25,7 @@ def fetch_players(app_id):
 
 
 def main():
+    sys.stdout.reconfigure(errors="replace")  # 한글 Windows 콘솔(cp949)에 없는 문자가 든 게임 이름도 출력되게
     now = datetime.now(KST)
     ts = now.strftime("%Y-%m-%d %H:%M:%S")
     games = read_games()

@@ -29,6 +29,7 @@ from datetime import datetime, timedelta, timezone
 KST = timezone(timedelta(hours=9), "KST")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GAMES_CSV = os.path.join(ROOT, "games.csv")
+AUTO_CSV = os.path.join(ROOT, "games_auto.csv")  # 인기 순위로 자동 추가 (update_auto.py)
 DATA_DIR = os.path.join(ROOT, "data")
 SNAP_DIR = os.path.join(DATA_DIR, "snapshots")
 ACH_CSV = os.path.join(DATA_DIR, "achievements.csv")
@@ -174,11 +175,14 @@ def fetch_schema(app_id):
 # ---------------------------------------------------------------- 본 처리
 
 def read_games():
-    games = []
-    for row in read_csv(GAMES_CSV):
+    """지정 목록(games.csv) + 자동 목록(games_auto.csv 중 active=1). 같은 게임은 한 번만."""
+    games, seen = [], set()
+    auto = [r for r in read_csv(AUTO_CSV) if r.get("active") == "1"]
+    for row in read_csv(GAMES_CSV) + auto:
         app_id = (row.get("app_id") or "").strip()
         name = (row.get("name") or "").strip()
-        if app_id.isdigit():
+        if app_id.isdigit() and app_id not in seen:
+            seen.add(app_id)
             games.append({"app_id": app_id, "name": name})
     return games
 
@@ -231,6 +235,7 @@ def apply_game(app_id, name, percents, schema, today, ts, existing, changes):
 
 
 def main():
+    sys.stdout.reconfigure(errors="replace")  # 한글 Windows 콘솔(cp949)에 없는 문자가 든 게임 이름도 출력되게
     now = datetime.now(KST)
     today = now.strftime("%Y-%m-%d")
     ts = now.strftime("%Y-%m-%d %H:%M:%S")

@@ -17,6 +17,7 @@ KST = timezone(timedelta(hours=9), "KST")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
 GAMES_CSV = os.path.join(ROOT, "games.csv")
+AUTO_CSV = os.path.join(ROOT, "games_auto.csv")  # 인기 순위로 자동 추가 (update_auto.py)
 
 MAX_ATTEMPTS = 3   # 실패 시 최대 시도 횟수
 TIMEOUT = 30       # 요청 1회 제한 시간(초)
@@ -99,11 +100,14 @@ def append_csv(path, fields, rows):
 
 
 def read_games():
-    games = []
-    for row in read_csv(GAMES_CSV):
+    """지정 목록(games.csv) + 자동 목록(games_auto.csv 중 active=1). 같은 게임은 한 번만."""
+    games, seen = [], set()
+    auto = [r for r in read_csv(AUTO_CSV) if r.get("active") == "1"]
+    for row in read_csv(GAMES_CSV) + auto:
         app_id = (row.get("app_id") or "").strip()
         name = (row.get("name") or "").strip()
-        if app_id.isdigit():
+        if app_id.isdigit() and app_id not in seen:
+            seen.add(app_id)
             games.append({"app_id": app_id, "name": name})
     return games
 
