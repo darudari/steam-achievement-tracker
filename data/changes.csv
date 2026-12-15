@@ -1,1 +1,151 @@
 ﻿detected_at,app_id,game_name,achievement_id,change_type,old_value,new_value
+2026-12-16 04:31:49,3065800,마라톤,ACH4,description_changed,탈출을 7회 성공하세요.,원정 또는 탈출에서 탈출을 7회 성공하세요.
+2026-12-16 04:31:49,3065800,마라톤,ACH3,description_changed,임무를 21회 완료하세요.,원정 또는 탈출에서 임무를 21회 완료하세요.
+2026-12-16 04:31:49,3065800,마라톤,ACH9,description_changed,경쟁자 러너를 14회 처치하세요.,경쟁자 러너를 49회 처치하세요.
+2026-12-16 04:31:49,3065800,마라톤,ACH13,description_changed,한 시즌에서 시즌 레벨 100을 달성하세요.,러너 레벨 100을 달성하세요.
+2026-12-16 04:31:49,1144200,Ready or Not,ACH_FIRST_ARREST,name_changed,First Arrest,첫 체포
+2026-12-16 04:31:49,1144200,Ready or Not,ACH_FIRST_ARREST,description_changed,Arrest your first suspect or civilian,첫 번째 용의자 또는 시민을 체포하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A47,name_changed,Arrest Warrant,체포 영장
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A47,description_changed,Arrest 50 suspects or civilians,용의자 또는 시민을 50명 체포하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A48,name_changed,A Rest For The Wicked,악당이 쉴 곳
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A48,description_changed,Arrest 100 suspects or civilians,용의자 또는 시민을 100명 체포하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A52,name_changed,Peeping Tom,엿보는 사람
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A52,description_changed,Use the 'Mirrorgun' 30 times under a door,문 아래로 '미러건'을 30회 사용하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A12,name_changed,The Magician,마술사
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A12,description_changed,Arrest a downed suspect only to find out they were faking it,쓰러진 것처럼 속이고 있던 용의자를 체포하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A1,name_changed,The War,전쟁
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A1,description_changed,"Complete ‘Thank You, Come Again’, ‘Rust Belt’ and ‘Twisted Nerve’ at C+ on 'Standard' difficulty or higher","'감사합니다, 또 오세요', '러스트 벨트', '뒤틀린 신경'을 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A45,name_changed,Walnut Warrior,호두나무 전사
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A45,description_changed,"Command your squad to breach a door, 20 times",분대에 문을 돌파하라고 20회 명령하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A5,name_changed,The Exploited,착취
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A5,description_changed,"Complete ‘The Spider’, ‘Valley of the Dolls’, ‘Sinuous Trail’, and '23 Megabytes a Second' at C+ on 'Standard' difficulty or higher","'거미', '인형의 계곡', '굴곡진 추적', '초당 23메가바이트'를 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A46,name_changed,Mahogany Masochist,마호가니 마조히스트
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A46,description_changed,"Command your squad to breach a door, 50 times",분대에 문을 돌파하라고 50회 명령하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A50,name_changed,Silly String,짜증 나는 끈
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A50,description_changed,Disarm 10 tripwires,철사 덫을 10개 해체하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A37,name_changed,Practice Makes Perfect,연습이 완벽을 만든다
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A37,description_changed,Complete 'Training','훈련'을 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A3,name_changed,The Left Behind,낙오자들
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A3,description_changed,"Complete ‘Carriers of the Vine’, ‘Sins of the Father’, ‘Ides of March’, and ‘A Lethal Obsession’ at C+ on 'Standard' difficulty or higher","'포도덩굴의 운반자들', '아버지의 죄', '3월 15일', '살상 강박'을 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A54,name_changed,"Click From 3, 4 Is Binding",4번 핀은 아직이야
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A54,description_changed,Unlock 20 doors using the 'Lockpick Gun','락픽 건'을 사용해 문의 잠금을 20회 해제하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A4,name_changed,The Abducted,납치
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A4,description_changed,"Complete ‘Buy Cheap, Buy Twice', ‘Hide and Seek', 'Ends of the Earth’, and 'Greased Palms’ at C+ on 'Standard' difficulty or higher","'싼 게 비지떡', '숨바꼭질', '지구의 끝', '기름투성이 손바닥'을 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A51,name_changed,Here's Johnny,까꿍
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A51,description_changed,Breach 20 locked doors with the 'Battering Ram','배터링 램'으로 잠긴 문을 20개 돌파하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A2,name_changed,The Decaying City,쇠락하는 도시
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A2,description_changed,"Complete ‘Elephant’, ‘Relapse’ and ‘Neon Tomb’ at C+ on 'Standard' difficulty or higher","'코끼리', '재발', '네온 무덤'을 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A17,name_changed,Cut To Pieces,조각조각
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A17,description_changed,Complete ‘Narcos’ at C+ on 'Standard' difficulty or higher,'마약'을 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A53,name_changed,Say Hello To My Little Friend,내 친구한테 인사해
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A53,description_changed,Stun enemies with any 'M320' 30 times,아무 'M320'으로 적을 30번 기절시키세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A16,name_changed,Panic Room,패닉룸
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A16,description_changed,Complete ‘Lawmaker’ at C+ on 'Standard' difficulty or higher,'의원'을 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A56,name_changed,The Tactician,전술가
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A56,description_changed,"Complete a mission without using a weapon and only relying on deployables, tactical gear, and bash on 'Standard' difficulty or higher","'표준' 난이도 이상에서 무기를 사용하지 않고 배치물, 전술 기어, 후려치기만 사용해 임무를 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A43,name_changed,Fool Me Once,한 번 속지
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A15,name_changed,Back To School,다시 학교로
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A15,description_changed,Complete ‘Dorms’ at C+ on 'Standard' difficulty or higher,'기숙사'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A26,name_changed,The Meek & The Earth,약자와 지구
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A26,description_changed,Complete ‘Leviathan’ at C+ on 'Standard' difficulty or higher,'레비아단'을 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A14,name_changed,Due Process,적법한 절차
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A14,description_changed,Incapacitate a suspect with a C2 charge,용의자를 C2 폭발물로 저지하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A25,name_changed,The Dogs Heads,개의 머리
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A25,description_changed,Complete ‘Mirage at Sea’ at C+ on 'Standard' difficulty or higher,'바다의 신기루'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A32,name_changed,"Smile, You’re On Camera!",웃어요. 촬영 중입니다!
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A49,name_changed,What's In The Box?!,상자 안에 뭐가 들어 있지?!
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A49,description_changed,Inspect any evidence item from the 'Evidence locker' in the 'Headquarters','본부'의 '증거 사물함'에서 아무 증거 아이템을 조사하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A29,name_changed,Party Crasher,파티 망치기
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A29,description_changed,"During ‘Mirage at Sea’, apprehend Sah’id before the order is given to murder civilians, and no civilians are killed on 'Standard' difficulty or higher","'표준' 난이도 이상의 '바다의 신기루' 중 시민을 살해하라는 명령이 내려지기 전에 사히드를 검거하고, 시민이 아무도 살해당하지 않게 하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A57,name_changed,By the Book,규칙대로
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A57,description_changed,Complete a mission while only commanding your officers and not using anything from your loadout on 'Standard' difficulty or higher,'표준' 난이도 이상에서 경관에게만 지휘하고 로드아웃에서 아무것도 사용하지 않고 임무를 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A11,name_changed,The Devil,악마
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A11,description_changed,Use the secret command for your SWAT team (kill me command),SWAT 팀에 비밀 명령어(날 죽여)를 사용하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A27,name_changed,The Margay,얼룩살쾡이
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A27,description_changed,Complete ‘3 Letter Triad’ at C+ on 'Standard' difficulty or higher,"'3문자, 3단체'를 '표준' 난이도 이상에서 C+로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A59,name_changed,The False Idol,거짓된 우상
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A59,description_changed,Complete ‘All Gods Burn’ at C+ on 'Standard' difficulty or higher,모든 신은 불탄다'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A44,name_changed,Fool Me Twice,두 번 속냐
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A65,name_changed,All Secrets Safe,금고는 안전해
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A58,name_changed,The Flashpoint,플래시포인트
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A58,description_changed,Complete ‘No Good Deed’ at C+ on 'Standard' difficulty or higher,선행의 대가'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A39,name_changed,Temperance,절제
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A39,description_changed,Drink one too many coffees,커피를 과하게 마시세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A67,name_changed,Eye of Providence,전지의 눈
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A67,description_changed,Find and use all major world interactables in every Boiling Point level.,모든 Boiling Point 레벨에서 주요 상호작용 오브젝트를 전부 찾아 사용하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A60,name_changed,The Final Directive,마지막 지령
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A60,description_changed,Complete ‘A New America’ at C+ on 'Standard' difficulty or higher,새로운 아메리카'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A9,name_changed,The Hanged Man,매달린 사람
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A9,description_changed,"Complete ‘Hide and Seek' using only a taser, flashbangs, and bash on 'Standard' difficulty or higher","'표준' 난이도 이상에서 테이저, 섬광탄, 후려치기만 사용해 '숨바꼭질'을 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A19,name_changed,Beat Cop,순찰 경찰
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A19,description_changed,Complete ‘Narcos’ using only lethal pistols but without using grenades or launchers on 'Standard' difficulty or higher,'표준' 난이도 이상에서 수류탄 또는 발사기를 사용하지 않고 살상 권총만 사용해 '마약'을 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A41,name_changed,Off Duty,비번
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A41,description_changed,"Complete ‘Thank You, Come Again’ without armor and a helmet on 'Standard' difficulty or higher","'감사합니다, 또 오세요'를 방탄복과 헬멧 없이 '표준' 난이도 이상으로 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A20,name_changed,Hidden and Dangerous,숨겨진 위험
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A20,description_changed,Restrain all civilians in ‘Lawmaker’ without neutralizing any suspects on 'Standard' difficulty or higher,'표준' 난이도 이상의 '의원'에서 용의자를 무력화하지 않은 상태로 모든 시민을 제압하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A6,name_changed,Medal of Valor,무공 훈장
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A6,description_changed,Complete all base game missions at S on 'Standard' difficulty or higher,모든 기본 게임 임무를 '표준' 난이도 이상에서 S로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A13,name_changed,The Fool,바보
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A13,description_changed,Be killed by a civilian,시민에게 처치되세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A23,name_changed,After the Storm,폭풍이 지난 후
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A23,description_changed,Complete all Home Invasion levels at S on 'Standard' difficulty or higher,모든 Home Invasion 레벨을 '표준' 난이도 이상에서 S로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A10,name_changed,Way Out West,저 멀리 서쪽에
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A10,description_changed,Complete ‘Rust Belt’ using only the .357 Magnum as a weapon on 'Standard' difficulty or higher,'표준' 난이도 이상에서 무기로 .357 매그넘만 사용해 '러스트 벨트'를 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A21,name_changed,Meldonin,멜도닌
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A21,description_changed,Complete all ‘Dorms’ main objectives in five minutes on 'Standard' difficulty or higher,'표준' 난이도 이상에서 5분 안에 '기숙사'의 모든 주요 목표를 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A38,name_changed,Dress to Impress,끝내주는 패션
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A38,description_changed,Unlock all base game customization items,모든 기본 게임 커스터마이즈 아이템을 잠금 해제하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A33,name_changed,Justice Uncovers Depths Ghosts in Elysium,정의가 밝혀낸 엘리시움 깊은 곳의 유령
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A40,name_changed,Toxic Fumes,유독한 연기
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A40,description_changed,"Complete 'Twisted Nerve' using only VPL-25, cs gas, gasmasks, and bash on 'Standard' difficulty or higher","'표준' 난이도 이상에서 VPL-25, 최루가스, 방독면만 사용해 '뒤틀린 신경'을 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A36,name_changed,The Emperor,황제
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A36,description_changed,Unlock each unique officer trait at least once,각 고유 경관 특성을 최소 한 번 잠금 해제하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A28,name_changed,From Land to Sea,육지에서 바다로
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A28,description_changed,Complete all Dark Waters levels at S on 'Standard' difficulty or higher,모든 Dark Waters 레벨을 '표준' 난이도 이상에서 S로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A7,name_changed,The World,세계
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A7,description_changed,Complete Ready or Not in ‘Ironman mode’ on 'Standard' difficulty or higher,Ready or Not을 '표준' 난이도 이상에서 '철인 모드'로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A68,name_changed,The Comedown,각성 후유증
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A68,description_changed,Complete 'Overdrive' at C+ on 'Standard' difficulty or higher,'폭주'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A55,name_changed,Door Kickers,문은 차야 제맛
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A55,description_changed,Have 2 officers with an active “Kicker” trait assigned to the roster and kick a door open in any mission,아무 임무에서든 '키커' 특성이 활성화된 경관 2명을 명단에 배치한 상태로 문을 차세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A42,name_changed,Who is Pepe Silvia?,페페 실비아가 누구야?
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A42,description_changed,On 'A Lethal Obsession' play all of the audiotapes that can be found in the mission,'살상 강박' 임무에서 찾을 수 있는 모든 오디오 테이프를 재생하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A8,name_changed,The Hermit,은둔자
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A8,description_changed,Complete Ready or Not in ‘Ironman mode’ without losing a single officer on 'Standard' difficulty or higher,Ready or Not을 '표준' 난이도 이상에서 단 한 명의 경관도 잃지 않고 '철인 모드'로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A24,name_changed,From House to Home,진정한 집으로
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A24,description_changed,Get all Ready Or Not Home Invasion DLC achievements,모든 Ready Or Not Home Invasion DLC 도전 과제를 획득하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A66,name_changed,Targeted Manipulation,표적 조작
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A72,name_changed,High-End Escort,고급 호위
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A72,description_changed,Successfully escort a VIP out of any level once,어느 레벨에서든 VIP를 1회 성공적으로 호위하여 탈출시키세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A69,name_changed,The Paper Tiger,종이호랑이
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A69,description_changed,Complete 'No reservations' at C+ on 'Standard' difficulty or higher,'예약 불가'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A35,name_changed,I'm Too Old For This…,이러기엔 너무 늙었어...
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A35,description_changed,Complete all base game missions on 'Hard' difficulty in any game mode,모든 기본 게임 임무를 아무 게임 모드에서 '어려움' 난이도로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A31,name_changed,Sleeper Agent,잠복 요원
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A31,description_changed,"During ‘3 Letter Triad’, apprehend or incapacitate 15 suspects consecutively, within 15 seconds of one another on 'Standard' difficulty or higher","'표준' 난이도 이상의 '3문자, 3단체'에서 15명의 용의자를 연속으로, 이전 용의자 검거 또는 저지 후 15초 이내에 검거하거나 저지하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A30,name_changed,Big Shell Specialist,엄청난 사격 전문가
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A30,description_changed,"During ‘Leviathan’, successfully hit two long-range headshots, on two different active Suspects, located over 30m away from you on 'Standard' difficulty or higher",'표준' 난이도 이상의 '레비아단' 중 30m 이상 떨어져 있는 활동 중인 용의자 2명에게 원거리 헤드샷을 2번 적중하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A34,name_changed,Getting Your Sea Legs,새로운 환경에 적응하기
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A34,description_changed,Get all Ready Or Not Dark Waters DLC achievements,Ready Or Not Dark Waters DLC의 모든 도전 과제를 획득하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A70,name_changed,The Fisher King,어부 왕
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A70,description_changed,Complete 'Exodus' at C+ on 'Standard' difficulty or higher,'엑소더스'를 '표준' 난이도 이상에서 C+로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A61,name_changed,Nosce Te Ipsum,네 자신을 알라
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A61,description_changed,Complete all Boiling Point levels at S on 'Standard' difficulty or higher,모든 Boiling Point 레벨을 '표준' 난이도 이상에서 S로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A63,name_changed,The Heat is On,더해지는 열기
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A63,description_changed,"Complete ‘All Gods Burn’ without Armor or a Shield equipped and without using grenades, on ‘Hard’ difficulty.","어려움' 난이도에서 방탄복 또는 방패를 장착하지 않고, 수류탄 사용 없이 '모든 신은 불탄다'를 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A64,name_changed,Programmed Psychosis,프로그래밍된 광기
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A64,description_changed,"Complete ‘A New America’, alone in a multiplayer lobby, on ‘Hard’ difficulty. ",어려움' 난이도에서 멀티플레이어 로비에 혼자 남은 상태로 '새로운 아메리카'를 완료하세요 
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A62,name_changed,"My Eyes, It Burns!",눈이 따가워!
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A62,description_changed,"During any Boiling Point mission, while you are actively taking damage from toxic gas, incapacitate three different active Suspects within 5 seconds of one another on ‘Standard’ or higher.",표준' 난이도 이상에서 Boiling Point 임무 중 유독 가스로 피해를 받고 있는 상태에서 5초 이내에 활성 용의자 3명을 무력화하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A75,name_changed,The Good Shepherd,선한 목자
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A75,description_changed,"Complete the VIP Escort without arresting, incapacitating, or killing any other suspects","다른 용의자를 체포, 무력화, 사살하지 않고 VIP 호위를 완료하세요"
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A73,name_changed,Death Race,죽음의 경주
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A73,description_changed,Complete all 'Overdrive' main objectives in five minutes on 'Standard' difficulty or higher,'표준' 난이도 이상에서 5분 안에 '폭주'의 모든 주요 목표를 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A71,name_changed,Pleading the Fifth,묵비권 행사
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A71,description_changed,Complete all The Fifth Gate levels at S on 'Standard' difficulty or higher,모든 The Fifth Gate 레벨을 '표준' 난이도 이상에서 S로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A77,name_changed,In the Driver’s Seat,운전대 장악
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A77,description_changed,Get all Ready or Not The Fifth Gate DLC achievements,Ready or Not The Fifth Gate DLC의 모든 도전 과제를 획득하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A76,name_changed,Man on Fire,맨 온 파이어
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A76,description_changed,"While escorting a VIP, neutralize four suspects and successfully complete the mission",VIP를 호위하는 동안 용의자 4명을 무력화하고 임무를 성공적으로 완료하세요
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A74,name_changed,Disruptive Diner,민폐 손님
+2026-12-16 04:31:49,1144200,Ready or Not,ACHIEVEMENT_A74,description_changed,Complete 'No reservations' using only the Gen-12 SBS Beanbang as a weapon,Gen-12 SBS 빈백만 무기로 사용하여 '예약 불가'를 완료하세요
